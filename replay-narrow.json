@@ -110,12 +110,12 @@
     "theorem": "NarrowTuples.upper4032"
   },
   {
-    "id": "admissible-tuple-4033-upper-36934",
+    "id": "admissible-tuple-4033-upper-36928",
     "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
     "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
     "args": [
       4033,
-      36934
+      36928
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowA",
     "theorem": "NarrowTuples.upper4033"
@@ -484,12 +484,12 @@
     "theorem": "NarrowTuples.upper4642"
   },
   {
-    "id": "admissible-tuple-4660-upper-43350",
+    "id": "admissible-tuple-4660-upper-43344",
     "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
     "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
     "args": [
       4660,
-      43350
+      43344
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowD",
     "theorem": "NarrowTuples.upper4660"
@@ -682,45 +682,45 @@
     "theorem": "NarrowTuples.upper3371"
   },
   {
-    "id": "admissible-tuple-3420-upper-30748",
+    "id": "admissible-tuple-3420-upper-30744",
     "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
     "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
     "args": [
       3420,
-      30748
+      30744
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowF",
     "theorem": "NarrowTuples.upper3420"
   },
   {
-    "id": "admissible-tuple-3426-upper-30808",
+    "id": "admissible-tuple-3426-upper-30792",
     "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
     "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
     "args": [
       3426,
-      30808
+      30792
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowF",
     "theorem": "NarrowTuples.upper3426"
   },
   {
-    "id": "admissible-tuple-3428-upper-30820",
+    "id": "admissible-tuple-3428-upper-30814",
     "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
     "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
     "args": [
       3428,
-      30820
+      30814
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowF",
     "theorem": "NarrowTuples.upper3428"
   },
   {
-    "id": "admissible-tuple-3431-upper-30844",
+    "id": "admissible-tuple-3431-upper-30832",
     "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
     "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
     "args": [
       3431,
-      30844
+      30832
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowF",
     "theorem": "NarrowTuples.upper3431"
@@ -1309,12 +1309,12 @@
     "theorem": "NarrowTuples.upper2137"
   },
   {
-    "id": "admissible-tuple-2321-upper-20048",
+    "id": "admissible-tuple-2321-upper-20046",
     "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
     "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
     "args": [
       2321,
-      20048
+      20046
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowK",
     "theorem": "NarrowTuples.upper2321"
@@ -1991,23 +1991,23 @@
     "theorem": "NarrowTuples.upper4139"
   },
   {
-    "id": "admissible-tuple-4154-upper-38178",
+    "id": "admissible-tuple-4154-upper-38176",
     "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
     "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
     "args": [
       4154,
-      38178
+      38176
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowP",
     "theorem": "NarrowTuples.upper4154"
   },
   {
-    "id": "admissible-tuple-4155-upper-38194",
+    "id": "admissible-tuple-4155-upper-38190",
     "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
     "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
     "args": [
       4155,
-      38194
+      38190
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowP",
     "theorem": "NarrowTuples.upper4155"
@@ -2156,12 +2156,12 @@
     "theorem": "NarrowTuples.upper4434"
   },
   {
-    "id": "admissible-tuple-4435-upper-41006",
+    "id": "admissible-tuple-4435-upper-41004",
     "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
     "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
     "args": [
       4435,
-      41006
+      41004
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowQ",
     "theorem": "NarrowTuples.upper4435"
@@ -2244,12 +2244,12 @@
     "theorem": "NarrowTuples.upper4656"
   },
   {
-    "id": "admissible-tuple-4657-upper-43316",
+    "id": "admissible-tuple-4657-upper-43306",
     "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
     "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
     "args": [
       4657,
-      43316
+      43306
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowR",
     "theorem": "NarrowTuples.upper4657"
@@ -2308,5 +2308,412 @@
     ],
     "proofModule": "LeapsInBounds.Proofs.NarrowR",
     "theorem": "NarrowTuples.upper4958"
+  },
+  {
+    "id": "admissible-tuple-1493-upper-12254",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      1493,
+      12254
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper1493"
+  },
+  {
+    "id": "admissible-tuple-1585-upper-13106",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      1585,
+      13106
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper1585"
+  },
+  {
+    "id": "admissible-tuple-1763-upper-14760",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      1763,
+      14760
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper1763"
+  },
+  {
+    "id": "admissible-tuple-2322-upper-20056",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      2322,
+      20056
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper2322"
+  },
+  {
+    "id": "admissible-tuple-3320-upper-29744",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3320,
+      29744
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper3320"
+  },
+  {
+    "id": "admissible-tuple-3421-upper-30750",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3421,
+      30750
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper3421"
+  },
+  {
+    "id": "admissible-tuple-3422-upper-30754",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3422,
+      30754
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper3422"
+  },
+  {
+    "id": "admissible-tuple-3423-upper-30762",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3423,
+      30762
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper3423"
+  },
+  {
+    "id": "admissible-tuple-3425-upper-30788",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3425,
+      30788
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper3425"
+  },
+  {
+    "id": "admissible-tuple-3427-upper-30810",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3427,
+      30810
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper3427"
+  },
+  {
+    "id": "admissible-tuple-3429-upper-30822",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3429,
+      30822
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper3429"
+  },
+  {
+    "id": "admissible-tuple-3430-upper-30826",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3430,
+      30826
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowS",
+    "theorem": "NarrowTuples.upper3430"
+  },
+  {
+    "id": "admissible-tuple-3432-upper-30846",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3432,
+      30846
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper3432"
+  },
+  {
+    "id": "admissible-tuple-3433-upper-30850",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3433,
+      30850
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper3433"
+  },
+  {
+    "id": "admissible-tuple-3434-upper-30864",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3434,
+      30864
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper3434"
+  },
+  {
+    "id": "admissible-tuple-3435-upper-30874",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3435,
+      30874
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper3435"
+  },
+  {
+    "id": "admissible-tuple-3480-upper-31352",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3480,
+      31352
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper3480"
+  },
+  {
+    "id": "admissible-tuple-3481-upper-31364",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3481,
+      31364
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper3481"
+  },
+  {
+    "id": "admissible-tuple-3537-upper-31928",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3537,
+      31928
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper3537"
+  },
+  {
+    "id": "admissible-tuple-3885-upper-35382",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3885,
+      35382
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper3885"
+  },
+  {
+    "id": "admissible-tuple-3971-upper-36312",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3971,
+      36312
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper3971"
+  },
+  {
+    "id": "admissible-tuple-3972-upper-36320",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3972,
+      36320
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper3972"
+  },
+  {
+    "id": "admissible-tuple-3973-upper-36330",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      3973,
+      36330
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper3973"
+  },
+  {
+    "id": "admissible-tuple-4004-upper-36656",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4004,
+      36656
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowT",
+    "theorem": "NarrowTuples.upper4004"
+  },
+  {
+    "id": "admissible-tuple-4106-upper-37668",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4106,
+      37668
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4106"
+  },
+  {
+    "id": "admissible-tuple-4107-upper-37674",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4107,
+      37674
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4107"
+  },
+  {
+    "id": "admissible-tuple-4153-upper-38160",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4153,
+      38160
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4153"
+  },
+  {
+    "id": "admissible-tuple-4180-upper-38444",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4180,
+      38444
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4180"
+  },
+  {
+    "id": "admissible-tuple-4260-upper-39260",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4260,
+      39260
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4260"
+  },
+  {
+    "id": "admissible-tuple-4436-upper-41010",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4436,
+      41010
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4436"
+  },
+  {
+    "id": "admissible-tuple-4658-upper-43320",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4658,
+      43320
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4658"
+  },
+  {
+    "id": "admissible-tuple-4659-upper-43328",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4659,
+      43328
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4659"
+  },
+  {
+    "id": "admissible-tuple-4838-upper-45138",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4838,
+      45138
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4838"
+  },
+  {
+    "id": "admissible-tuple-4839-upper-45144",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4839,
+      45144
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4839"
+  },
+  {
+    "id": "admissible-tuple-4857-upper-45336",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4857,
+      45336
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4857"
+  },
+  {
+    "id": "admissible-tuple-4858-upper-45344",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4858,
+      45344
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowU",
+    "theorem": "NarrowTuples.upper4858"
+  },
+  {
+    "id": "admissible-tuple-4861-upper-45372",
+    "statementModule": "LeapsInBounds.Statements.AdmissibleTuple",
+    "statement": "LeapsInBounds.AdmissibleTuple.UpperBound",
+    "args": [
+      4861,
+      45372
+    ],
+    "proofModule": "LeapsInBounds.Proofs.NarrowV",
+    "theorem": "NarrowTuples.upper4861"
   }
 ]
